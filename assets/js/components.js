@@ -34,7 +34,7 @@
               <span class="brand__mark" aria-hidden="true">Q</span>
               <span class="brand__text"><strong>QSS CareTrack</strong><span>RTLS</span></span>
             </a>
-            <p>Indoor visibility software for hospitals, clinics, assisted living teams, and large healthcare campuses.</p>
+            <p>Enterprise indoor visibility software for hospitals, clinics, assisted living teams, and large healthcare campuses.</p>
           </div>
           <div><h2>Platform</h2><ul class="footer-links"><li><a href="services.html#patient-tracking">Patient Tracking</a></li><li><a href="services.html#asset-tracking">Asset Tracking</a></li><li><a href="services.html#device-health">Device Health</a></li><li><a href="services.html#access-control">Role-Based Access</a></li></ul></div>
           <div><h2>Company</h2><ul class="footer-links"><li><a href="about.html">About</a></li><li><a href="blog.html">Resources</a></li><li><a href="contact.html">Contact</a></li></ul></div>
@@ -46,7 +46,7 @@
     cta: `
       <section class="cta-band section" aria-labelledby="shared-cta-title">
         <div class="container cta-band__inner">
-          <div><p class="eyebrow">Deployment-ready visibility</p><h2 id="shared-cta-title">Plan a smarter RTLS rollout for your facility.</h2><p>Talk with our team about buildings, floors, rooms, tags, anchors, alert workflows, and the operational outcomes you want to improve.</p></div>
+          <div><p class="eyebrow">Deployment-ready visibility</p><h2 id="shared-cta-title">Plan an RTLS rollout with the right clinical and operational context.</h2><p>Talk with our team about locations, tags, anchors, alert workflows, user access, and the facility outcomes your stakeholders need to improve.</p></div>
           <div class="cta-band__actions"><a class="button button--primary" href="contact.html">Book a Demo</a><a class="button button--secondary" href="services.html">Explore Platform</a></div>
         </div>
       </section>

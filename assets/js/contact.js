@@ -28,7 +28,7 @@
       return;
     }
 
-    showStatus(form, "Thanks. Your consultation request is ready for a CRM or email integration.");
+    showStatus(form, "Thank you. Your consultation request is ready for CRM or email integration.");
     clearForm(form);
   }
 

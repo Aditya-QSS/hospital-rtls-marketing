@@ -107,7 +107,7 @@
 
       form.reset();
       if (status) {
-        status.textContent = "Thanks. You are on the resource list.";
+        status.textContent = "Thank you. You are on the RTLS resource list.";
       }
     });
   }
