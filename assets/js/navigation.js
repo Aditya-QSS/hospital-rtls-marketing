@@ -19,13 +19,32 @@
   function closeNavigation(nav, toggle) {
     document.body.classList.remove("nav-open");
     nav.classList.remove("is-open");
+    toggle.classList.remove("is-active");
     toggle.setAttribute("aria-expanded", "false");
   }
 
   function toggleNavigation(nav, toggle) {
     const isOpen = nav.classList.toggle("is-open");
     document.body.classList.toggle("nav-open", isOpen);
+    toggle.classList.toggle("is-active", isOpen);
     toggle.setAttribute("aria-expanded", String(isOpen));
+  }
+
+  function closeOnEscape(nav, toggle) {
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && nav.classList.contains("is-open")) {
+        closeNavigation(nav, toggle);
+        toggle.focus();
+      }
+    });
+  }
+
+  function closeOnResize(nav, toggle) {
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 840 && nav.classList.contains("is-open")) {
+        closeNavigation(nav, toggle);
+      }
+    });
   }
 
   function bindMobileNavigation() {
@@ -42,6 +61,8 @@
         closeNavigation(nav, toggle);
       }
     });
+    closeOnEscape(nav, toggle);
+    closeOnResize(nav, toggle);
   }
 
   function initNavigation() {

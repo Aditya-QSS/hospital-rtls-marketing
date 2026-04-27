@@ -1,4 +1,8 @@
 @media (max-width: 1080px) {
+  :root {
+    --section-y: 88px;
+  }
+
   .feature-grid,
   .product-grid,
   .blog-grid {
@@ -14,6 +18,7 @@
   .contact-layout,
   .faq-grid {
     grid-template-columns: 1fr;
+    gap: 46px;
   }
 
   .platform-visual--hero {
@@ -28,6 +33,7 @@
 @media (max-width: 840px) {
   :root {
     --header-height: 68px;
+    --section-y: 74px;
   }
 
   .container {
@@ -57,15 +63,18 @@
 
   .primary-nav {
     position: fixed;
-    inset: var(--header-height) 0 auto 0;
+    inset: var(--header-height) 12px auto 12px;
     display: none;
     align-items: stretch;
     flex-direction: column;
-    gap: 0;
+    gap: 4px;
     background: #fff;
-    border-bottom: 1px solid var(--color-line);
-    box-shadow: var(--shadow-card);
-    padding: 10px 16px 18px;
+    border: 1px solid var(--color-line);
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+    box-shadow: var(--shadow-soft);
+    padding: 12px;
+    transform-origin: top;
+    animation: mobileNavIn 180ms ease;
   }
 
   .primary-nav.is-open {
@@ -74,11 +83,12 @@
 
   .primary-nav a {
     border-radius: var(--radius-sm);
-    padding: 14px 12px;
+    padding: 15px 13px;
   }
 
   .hero {
-    padding-top: 70px;
+    padding-top: 74px;
+    padding-bottom: 76px;
   }
 
   .dashboard-grid,
@@ -92,6 +102,10 @@
 
   .trust-strip span {
     border-bottom: 1px solid var(--color-line);
+  }
+
+  .trust-strip span + span {
+    border-left: 0;
   }
 
   .trust-strip span:last-child {
@@ -122,12 +136,17 @@
 }
 
 @media (max-width: 620px) {
+  :root {
+    --section-y: 64px;
+  }
+
   h1 {
-    font-size: 2.35rem;
+    font-size: 2.28rem;
+    line-height: 1.08;
   }
 
   h2 {
-    font-size: 1.8rem;
+    font-size: 1.72rem;
   }
 
   .brand__text strong {
@@ -137,6 +156,18 @@
   .brand__mark {
     width: 38px;
     height: 38px;
+  }
+
+  .brand__text span {
+    font-size: 0.7rem;
+  }
+
+  .hero__grid,
+  .showcase-grid,
+  .split,
+  .contact-layout,
+  .faq-grid {
+    gap: 34px;
   }
 
   .hero__actions,
@@ -160,6 +191,33 @@
     grid-template-columns: 1fr;
   }
 
+  .dashboard-grid {
+    gap: 10px;
+    padding: 14px;
+  }
+
+  .floor-map {
+    margin: 0 14px 14px;
+    min-height: 380px;
+    padding: 14px;
+  }
+
+  .metric-card,
+  .feature-card,
+  .product-card,
+  .process-card,
+  .outcome-card,
+  .pricing-card,
+  .blog-card,
+  .info-panel,
+  .newsletter-panel,
+  .contact-card,
+  .reassurance-card,
+  .contact-form,
+  .feature-detail {
+    padding: 22px;
+  }
+
   .form-grid {
     grid-template-columns: 1fr;
   }
@@ -170,5 +228,17 @@
 
   .footer-bottom {
     flex-direction: column;
+  }
+}
+
+@keyframes mobileNavIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scaleY(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
   }
 }
