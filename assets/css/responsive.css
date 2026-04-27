@@ -1,0 +1,174 @@
+@media (max-width: 1080px) {
+  .feature-grid,
+  .product-grid,
+  .blog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .feature-grid--four {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero__grid,
+  .showcase-grid,
+  .contact-layout,
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .platform-visual--hero {
+    transform: none;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 840px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .container {
+    width: min(100% - 32px, var(--container));
+  }
+
+  .section {
+    padding: 72px 0;
+  }
+
+  .section--compact {
+    padding: 36px 0;
+  }
+
+  .site-header {
+    padding-inline: 16px;
+  }
+
+  .nav-toggle {
+    display: block;
+    order: 3;
+  }
+
+  .header-cta {
+    display: none;
+  }
+
+  .primary-nav {
+    position: fixed;
+    inset: var(--header-height) 0 auto 0;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    background: #fff;
+    border-bottom: 1px solid var(--color-line);
+    box-shadow: var(--shadow-card);
+    padding: 10px 16px 18px;
+  }
+
+  .primary-nav.is-open {
+    display: flex;
+  }
+
+  .primary-nav a {
+    border-radius: var(--radius-sm);
+    padding: 14px 12px;
+  }
+
+  .hero {
+    padding-top: 70px;
+  }
+
+  .dashboard-grid,
+  .trust-strip__grid,
+  .outcome-grid,
+  .pricing-grid,
+  .two-card-grid,
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .trust-strip span {
+    border-bottom: 1px solid var(--color-line);
+  }
+
+  .trust-strip span:last-child {
+    border-bottom: 0;
+  }
+
+  .cta-band__inner,
+  .newsletter-panel,
+  .resource-toolbar {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .cta-band__actions,
+  .newsletter-form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .floor-map {
+    grid-template-columns: 1fr;
+    min-height: 420px;
+  }
+
+  .room--wide {
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 620px) {
+  h1 {
+    font-size: 2.35rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .brand__text strong {
+    font-size: 0.92rem;
+  }
+
+  .brand__mark {
+    width: 38px;
+    height: 38px;
+  }
+
+  .hero__actions,
+  .cta-band__actions {
+    width: 100%;
+  }
+
+  .button {
+    width: 100%;
+  }
+
+  .feature-grid,
+  .feature-grid--four,
+  .product-grid,
+  .process-grid,
+  .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
