@@ -3,7 +3,7 @@
   let searchTerm = "";
 
   function getResources() {
-    return window.CareTrackData.resources || [];
+    return window.IntraTraceData.resources || [];
   }
 
   function getCategories(resources) {
@@ -123,7 +123,7 @@
     renderResources();
   }
 
-  window.CareTrackBlog = {
+  window.IntraTraceBlog = {
     init: initBlog
   };
 })();

@@ -553,7 +553,8 @@
   display: grid;
   gap: 8px;
   color: #375066;
-  font-weight: 800;
+  font-size: 0.95rem;
+  font-weight: 650;
 }
 
 .form-grid {

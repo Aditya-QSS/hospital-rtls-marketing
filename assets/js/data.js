@@ -1,4 +1,4 @@
-window.CareTrackData = {
+window.IntraTraceData = {
   resources: [
     {
       title: "How RTLS Improves Patient Flow Across Busy Hospital Floors",

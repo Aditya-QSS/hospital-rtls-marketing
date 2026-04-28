@@ -70,7 +70,7 @@
     bindMobileNavigation();
   }
 
-  window.CareTrackNavigation = {
+  window.IntraTraceNavigation = {
     init: initNavigation
   };
 })();

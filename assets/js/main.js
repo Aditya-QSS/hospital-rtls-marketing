@@ -8,14 +8,14 @@
   }
 
   function initSite() {
-    initOptionalModule("CareTrackNavigation");
-    initOptionalModule("CareTrackAnimations");
-    initOptionalModule("CareTrackBlog");
-    initOptionalModule("CareTrackContact");
+    initOptionalModule("IntraTraceNavigation");
+    initOptionalModule("IntraTraceAnimations");
+    initOptionalModule("IntraTraceBlog");
+    initOptionalModule("IntraTraceContact");
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    window.CareTrackComponents
+    window.IntraTraceComponents
       .loadAll()
       .catch((error) => {
         console.error(error);

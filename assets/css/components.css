@@ -54,8 +54,12 @@
   letter-spacing: 0.12em;
 }
 
+.brand--footer .brand__text strong {
+  color: #ffffff;
+}
+
 .brand--footer .brand__text span {
-  color: #a9c2d8;
+  color: #ffffff;
 }
 
 .primary-nav {
@@ -330,7 +334,7 @@
 .site-footer p,
 .site-footer li,
 .site-footer a {
-  color: #b9cada;
+  color: #ffffff;
 }
 
 .footer-grid {
@@ -345,7 +349,9 @@
 }
 
 .site-footer h2 {
+  color: #ffffff;
   font-size: 0.86rem;
+  font-weight: 850;
   margin-bottom: 14px;
   text-transform: uppercase;
   letter-spacing: 0.12em;

@@ -40,7 +40,7 @@
     }
   }
 
-  window.CareTrackContact = {
+  window.IntraTraceContact = {
     init: initContactForm
   };
 })();

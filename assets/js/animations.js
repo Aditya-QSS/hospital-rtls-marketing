@@ -31,7 +31,7 @@
     createObserver(elements);
   }
 
-  window.CareTrackAnimations = {
+  window.IntraTraceAnimations = {
     init: initReveals
   };
 })();
